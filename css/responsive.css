@@ -1,0 +1,43 @@
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        width:100%;
+        display:none;
+        margin-top:15px;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links li{
+        margin:10px 0;
+    }
+
+    .menu-toggle{
+        display:block;
+        position:absolute;
+        right:30px;
+        top:20px;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .profile-image{
+        width:140px;
+        height:140px;
+    }
+
+}
